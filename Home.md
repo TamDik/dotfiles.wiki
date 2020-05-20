@@ -1,15 +1,4 @@
 # dotfiles
-
-* [Install](#install)
-* [Requirements](#requirements)
-* [ZSH](#zsh)
-* [VIM](#vim)
-    * [Normal mode](#normal-mode)
-    * [Insert mode](#insert-mode)
-    * [Command-line mode](#command-line-mode)
-* [TMUX](#tmux)
-
-
 ## Install
 ```sh
 git clone https://github.com/TamDik/dotfiles.git
@@ -25,10 +14,7 @@ export DOTFILES=~/path/to/dotfiles
 * シェルがzshでなければ `chsh -s $(which zsh)` で変更
 * 表示を適切にするために [nerd-fonts](https://github.com/ryanoasis/nerd-fonts/blob/master/readme.md#font-installation) などのフォントが必要
 
-## ZSH
-* abbrev-alias で展開しない場合は `<Ctrl+x><Space>`
-
-## VIM
+## wiki
+* [ZSH](https://github.com/TamDik/dotfiles/wiki/zsh)
 * [VIM](https://github.com/TamDik/dotfiles/wiki/vim)
-
-## TMUX
+* [TMUX](https://github.com/TamDik/dotfiles/wiki/tmux)
