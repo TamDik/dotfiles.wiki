@@ -1,5 +1,4 @@
 # VIM Plugins
-
 ## [Shougo/dein.vim](https://github.com/Shougo/dein.vim)
 プラグインマネージャ
 
