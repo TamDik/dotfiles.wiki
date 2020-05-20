@@ -11,8 +11,10 @@ export DOTFILES=~/path/to/dotfiles
 ```
 
 ## Requirements
-* シェルがzshでなければ `chsh -s $(which zsh)` で変更
-* 表示を適切にするために [nerd-fonts](https://github.com/ryanoasis/nerd-fonts/blob/master/readme.md#font-installation) などのフォントが必要
+* zsh
+    * `chsh -s $(which zsh)`
+* 表示を適切にするためのフォント
+    * [nerd-fonts](https://github.com/ryanoasis/nerd-fonts/blob/master/readme.md#font-installation)
 
 ## wiki
 * [ZSH](https://github.com/TamDik/dotfiles/wiki/zsh)
