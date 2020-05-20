@@ -1,21 +1,69 @@
-# VIM Plugins
-* [Shougo/dein.vim](#shougodeinvim)
-* [cocopon/iceberg.vim](#cocoponicebergvim)
-* [itchyny/lightline.vim](#itchynylightlinevim)
-* [tpope/vim-surround](#tpopevim-surround)
-* [tpope/vim-repeat](#tpopevim-repeat)
-* [tpope/vim-commentary](#tpopevim-commentary)
-* [Shougo/deoplete.nvim](#shougodeopletenvim)<!--* [Shougo/neosnippet.vim](#shougoneosnippetvim) -->
-* [Shougo/neocomplete.vim](#shougoneocompletevim)
-* [SirVer/ultisnips](#sirverultisnips)
-* [honza/vim-snippets](#honzavim-snippets)
-* [junegunn/fzf](#junegunnfzf)
-* [junegunn/fzf.vim](#junegunnfzfvim)
-* [christoomey/vim-tmux-navigator](#christoomeyvim-tmux-navigator)
-* [dense-analysis/ale](#dense-analysisale)
-* [junegunn/goyo.vim](#junegunngoyovim)
+# VIM
+* [Mapping](#mapping)
+    * [Normal mode](#normal-node)
+    * [Insert mode](#insert-mode)
+    * [Command-line mode](#command-line-mode)
+* [Plugins](#plugins)
+    * [Shougo/dein.vim](#shougodeinvim)
+    * [cocopon/iceberg.vim](#cocoponicebergvim)
+    * [itchyny/lightline.vim](#itchynylightlinevim)
+    * [tpope/vim-surround](#tpopevim-surround)
+    * [tpope/vim-repeat](#tpopevim-repeat)
+    * [tpope/vim-commentary](#tpopevim-commentary)
+    * [Shougo/deoplete.nvim](#shougodeopletenvim)<!--* [Shougo/neosnippet.vim](#shougoneosnippetvim) -->
+    * [Shougo/neocomplete.vim](#shougoneocompletevim)
+    * [SirVer/ultisnips](#sirverultisnips)
+    * [honza/vim-snippets](#honzavim-snippets)
+    * [junegunn/fzf](#junegunnfzf)
+    * [junegunn/fzf.vim](#junegunnfzfvim)
+    * [christoomey/vim-tmux-navigator](#christoomeyvim-tmux-navigator)
+    * [dense-analysis/ale](#dense-analysisale)
+    * [junegunn/goyo.vim](#junegunngoyovim)
 
-## [Shougo/dein.vim](https://github.com/Shougo/dein.vim)
+
+`let mapleader = "\<Space>"` 
+## Mapping
+### Normal mode
+| map               | effect                      |
+| ----------------- | --------------------------- |
+| `<leader>ff`      | `:Files<CR>`                |
+| `<leader>fb`      | `:Buffers<CR>`              |
+| `<leader>fl`      | `:Lines<CR>`                |
+| `<leader>ft`      | `:Tags<CR>`                 |
+| `<leader>fh`      | `:History<CR>`              |
+| `<leader>g`       | `:Goyo<CR>`                 |
+| `<leader><Space>` | `:nohl<CR>`                 |
+| `<leader>s`       | `:sp<CR>`                   |
+| `<leader>v`       | `:vs<CR>`                   |
+| `<leader>q`       | `:q<CR>`                    |
+| `<leader>j`       | `:bprevious<CR>`            |
+| `<leader>k`       | `:bnext<CR>`                |
+| `<leader>a`       | `:ALEToggle<CR>`            |
+| `<leader>[`       | `<Plug>(ale_previous_wrap)` |
+| `<leader>]`       | `<Plug>(ale_next_wrap)`     |
+| `<F5>`            | `:w<CR>:!compiler %<CR>`    |
+| `nnoremap`        | `Y y$`                      |
+
+### Insert mode
+| map          | effect                                             |
+| ------------ | -------------------------------------------------- |
+| `jj`         | `<ESC>`                                            |
+| `<F5>`       | `<ESC>:w<CR>:!compiler %<CR>`                      |
+| `<tab>`      | スニペットの展開 or 次のプレースホルダーにジャンプ |
+| `<C-z>`      | 前のプレースホルダーにジャンプ                     |
+| `<c-x><c-k>` | `<plug>(fzf-complete-word)`                        |
+| `<c-x><c-f>` | `<plug>(fzf-complete-path)`                        |
+| `<c-x><c-l>` | `<plug>(fzf-complete-line)`                        |
+
+### Command-line mode
+| map    | effect                                           |
+| ------ | ------------------------------------------------ |
+| `%%`   | `getcmdtype() == ':' ? expand('%:h').'/' : '%%'` |
+
+
+
+## Plugins
+### [Shougo/dein.vim](https://github.com/Shougo/dein.vim)
 プラグインマネージャ
 
 ```vim
@@ -28,10 +76,10 @@ call dein#recache_runtimepath()
 このコマンドを実行後、vim を起動する度にプラグインを繰り返し読み込むようになってしまった。(20200518)
 原因はまだ分からないが、deinrc.vim 内の `dein#check_clean()` のパラグラフをコメントアウトすると正常に動作するようになった。
 
-## [cocopon/iceberg.vim](https://github.com/cocopon/iceberg.vim)
+### [cocopon/iceberg.vim](https://github.com/cocopon/iceberg.vim)
 カラースキーム
 
-## [itchyny/lightline.vim](https://github.com/itchyny/lightline.vim)
+### [itchyny/lightline.vim](https://github.com/itchyny/lightline.vim)
 ステータスラインの装飾
 ```vim
 set laststatus=2  " ステータスラインを常に表示
@@ -83,7 +131,7 @@ let g:lightline.mode_map = {
   \ }
 ```
 
-## [tpope/vim-surround](https://github.com/tpope/vim-surround)
+### [tpope/vim-surround](https://github.com/tpope/vim-surround)
 surroundings マッピングを追加する。
 | command    | effect                       |
 | ---------- | ---------------------------- |
@@ -97,7 +145,7 @@ surroundings マッピングを追加する。
 * `ys` や `yss` で囲み文字に開き括弧を指定した場合はスペースを括弧の内側に挿入し、閉じ括弧を指定した場合はスペースを挿入しない。
 * `)` の代わりに `b` を使うこともできる。
 
-## [tpope/vim-repeat](https://github.com/tpope/vim-repeat)
+### [tpope/vim-repeat](https://github.com/tpope/vim-repeat)
 `.` コマンドを、プラグインで追加されたマッピングに対応させる。
 対応しているプラグインは以下。
 * [tpope/vim-surround](https://github.com/tpope/vim-surround)
@@ -111,7 +159,7 @@ surroundings マッピングを追加する。
 silent! call repeat#set("\<Plug>MyWonderfulMap", v:count)
 ```
 
-## [tpope/vim-commentary](https://github.com/tpope/vim-commentary)
+### [tpope/vim-commentary](https://github.com/tpope/vim-commentary)
 コメントアウトマッピングを追加する
 | command             | effect                                  |
 | ------------------- | --------------------------------------- |
@@ -126,7 +174,7 @@ silent! call repeat#set("\<Plug>MyWonderfulMap", v:count)
 autocmd FileType apache setlocal commentstring=#\ %s
 ```
 
-## [Shougo/deoplete.nvim](https://github.com/Shougo/deoplete.nvim)
+### [Shougo/deoplete.nvim](https://github.com/Shougo/deoplete.nvim)
 入力補完。
 
 > vim では以下が必要
@@ -156,7 +204,7 @@ deoplete.nvim を使用可能にする。
 let g:deoplete#enable_at_startup = 1
 ```
 
-<!-- ## [Shougo/neosnippet.vim](https://github.com/Shougo/neosnippet.vim) -->
+<!-- ### [Shougo/neosnippet.vim](https://github.com/Shougo/neosnippet.vim) -->
 <!-- 現在開発はストップしていて、[Shougo/deoppet.nvim](https://github.com/Shougo/deoppet.nvim)に移行するらしいが、まだベーパーウェアな状態であるので未移行。 -->
 
 <!-- スニペット。deoplete と連携中。 -->
@@ -179,11 +227,11 @@ let g:deoplete#enable_at_startup = 1
 <!-- let g:neosnippet#snippets_directory='~/.vim/bundle/vim-snippets/snippets' -->
 <!-- ``` -->
 
-## [Shougo/neocomplete.vim](https://github.com/Shougo/neocomplete.vim)
+### [Shougo/neocomplete.vim](https://github.com/Shougo/neocomplete.vim)
 入力補完。
 * [Shougo/deoplete](https://github.com/Shougo/deoplete.nvim)に移行したい。neovim は移行済み。
 
-## [SirVer/ultisnips](https://github.com/SirVer/ultisnips)
+### [SirVer/ultisnips](https://github.com/SirVer/ultisnips)
 スニペットエンジン。deoplete との連携中。neocomplete では代わりに neosnippet.vim を使用している。(deoplete.vim でも neosnippet.vim が使えるかもしれない。)
 ```vim
 " スニペット展開するときのキー
@@ -199,12 +247,12 @@ let g:UltiSnipsJumpBackwardTrigger="<c-z>"
 let g:UltiSnipsEditSplit="vertical"
 ```
 
-## [honza/vim-snippets](https://github.com/honza/vim-snippets)
+### [honza/vim-snippets](https://github.com/honza/vim-snippets)
 スニペットを追加する
 * snippets/*: snipMate format のスニペット
 * UltiSnips/*: UltiSnips format のスニペット
 
-## [junegunn/fzf](https://github.com/junegunn/fzf)
+### [junegunn/fzf](https://github.com/junegunn/fzf)
 fzf を vim でも使用可能にする。
 ```vim
 " カレントディレクトリ以下のファイル
@@ -239,7 +287,7 @@ let g:fzf_colors = {'fg': ['fg', 'Normal'], 'bg': ['bg', 'Normal']}
 :call fzf#run(fzf#wrap({'source': 'ls'}))
 ```
 
-## [junegunn/fzf.vim](https://github.com/junegunn/fzf.vim)
+### [junegunn/fzf.vim](https://github.com/junegunn/fzf.vim)
 fzf の便利なコマンド集。
 | command           | effect                                                                |
 | ----------------- | --------------------------------------------------------------------- |
@@ -321,7 +369,7 @@ inoremap <expr> <c-x><c-k> fzf#vim#complete#word({'window': { 'width': 0.2, 'hei
 inoremap <expr> <c-x><c-k> fzf#vim#complete('cat /usr/share/dict/words')
 ```
 
-## [christoomey/vim-tmux-navigator](https://github.com/christoomey/vim-tmux-navigator)
+### [christoomey/vim-tmux-navigator](https://github.com/christoomey/vim-tmux-navigator)
 tmux と vim の画面移動を同一キーで行うことを可能にする。
 * `<ctrl-h>` => 左に移動
 * `<ctrl-j>` => 下に移動
@@ -390,7 +438,7 @@ bind C-l send-keys 'C-l'
 ```
 
 
-## [dense-analysis/ale](https://github.com/dense-analysis/ale)
+### [dense-analysis/ale](https://github.com/dense-analysis/ale)
 linter で解析。
 
 nvim で `ale_sign_error` や `ale_sign_warning` に全角文字を設定すると、エディタ部分の表示が左にずれる。signcolumn が全角文字に対応していないのかもしれない。
@@ -492,7 +540,7 @@ let g:ale_lint_on_enter = 0
 let g:ale_lint_on_save = 0
 ```
 
-## [junegunn/goyo.vim](https://github.com/junegunn/goyo.vim)
+### [junegunn/goyo.vim](https://github.com/junegunn/goyo.vim)
 ```vim
 " Goyo をトグルする
 :Goyo
