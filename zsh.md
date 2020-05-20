@@ -27,6 +27,7 @@
 ### Abbrev Alias
 * スペースキーで展開される
 * 展開しない場合は `<Ctrl+x><Space>`
+
 | abbrev alias | effect   |
 | ------------ | -------- |
 | `G`          | `| grep` |
