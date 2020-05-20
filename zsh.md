@@ -2,7 +2,6 @@
     * [Normal Alias](#normal-alias)
     * [Abbrev Alias](#abbrev-alias)
     * [Extension](#extension)
-** 
 
 ## Alias
 ### Normal Alias
