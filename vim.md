@@ -253,6 +253,28 @@ let g:UltiSnipsEditSplit="vertical"
 
 ### [junegunn/fzf](https://github.com/junegunn/fzf)
 fzf を vim でも使用可能にする。
+
+`set ambiwidth=double` が設定されていると、表示が乱れてしまう。
+そこで、fzf を起動したら `single` に変更して、抜け出したら `double` に復帰することにした。
+今のところ `FZFWindow()` をトリガーにしているが、 `fzf#run` をオーバーライドするなどして対応したい。
+```vim
+let s:fzf_win = -1
+function! FZFWindow()
+  set ambiwidth=single
+  ...
+  let s:fzf_win = nvim_open_win(...)
+  ...
+endfunction
+
+augroup FZFAmbi
+  autocmd!
+  autocmd BufWinLeave * if win_getid() == s:fzf_win | set ambiwidth=double | endif
+augroup END
+
+let g:fzf_layout = {'window': 'call FZFWindow()'}
+```
+
+
 ```vim
 " カレントディレクトリ以下のファイル
 " '~' を指定したり、オプションを指定したりできる
