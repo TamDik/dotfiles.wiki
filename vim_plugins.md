@@ -16,8 +16,6 @@
 * [dense-analysis/ale](#dense-analysisale)
 * [junegunn/goyo.vim](#junegunngoyovim)
 
-
-===================================================
 ## [Shougo/dein.vim](https://github.com/Shougo/dein.vim)
 プラグインマネージャ
 
