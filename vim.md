@@ -178,7 +178,7 @@ autocmd FileType apache setlocal commentstring=#\ %s
 
 > vim では以下が必要
 > * `has("python3") == 1`
-> ** `0` の時は `pip3 install --user pynvim` を実行
+>     * `has("python3") == 0` の時は `pip3 install --user pynvim` を実行
 > * [roxma/nvim-yarp](https://github.com/roxma/nvim-yarp)
 > * [roxma/vim-hug-neovim-rpc](https://github.com/roxma/vim-hug-neovim-rpc)
 
