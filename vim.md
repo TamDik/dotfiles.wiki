@@ -1,4 +1,4 @@
-# VIM
+# vim
 * [Mapping](#mapping)
     * [Normal mode](#normal-node)
     * [Insert mode](#insert-mode)

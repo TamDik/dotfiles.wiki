@@ -1,1 +1,1 @@
-# TMUX
+# tmux

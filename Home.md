@@ -17,6 +17,6 @@ export DOTFILES=~/path/to/dotfiles
     * [nerd-fonts](https://github.com/ryanoasis/nerd-fonts/blob/master/readme.md#font-installation)
 
 ## wiki
-* [ZSH](https://github.com/TamDik/dotfiles/wiki/zsh)
-* [VIM](https://github.com/TamDik/dotfiles/wiki/vim)
-* [TMUX](https://github.com/TamDik/dotfiles/wiki/tmux)
+* [zsh](https://github.com/TamDik/dotfiles/wiki/zsh)
+* [vim](https://github.com/TamDik/dotfiles/wiki/vim)
+* [tmux](https://github.com/TamDik/dotfiles/wiki/tmux)
