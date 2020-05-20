@@ -18,5 +18,5 @@ export DOTFILES=~/path/to/dotfiles
 ## ZSH
 
 ## VIM
-
+* [Plugins](https://github.com/TamDik/dotfiles/wiki/vim_plugins)
 ## TMUX
