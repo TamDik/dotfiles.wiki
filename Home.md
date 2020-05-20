@@ -29,7 +29,7 @@ export DOTFILES=~/path/to/dotfiles
 * abbrev-alias で展開しない場合は `<Ctrl+x><Space>`
 
 ## VIM
-* [Plugins](https://github.com/TamDik/dotfiles/wiki/vim_plugins)
+* [Plugins](https://github.com/TamDik/dotfiles/wiki/vim)
 
 `let mapleader = "\<Space>"` 
 ### Normal mode
