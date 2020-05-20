@@ -30,13 +30,13 @@
 
 | abbrev alias | effect   |
 | ------------ | -------- |
-| `G`          | `| grep` |
-| `L`          | `| less` |
-| `M`          | `| more` |
-| `H`          | `| head` |
-| `T`          | `| tail` |
-| `A`          | `| awk`  |
-| `and`        | `|`      |
+| `G`          | `\| grep` |
+| `L`          | `\| less` |
+| `M`          | `\| more` |
+| `H`          | `\| head` |
+| `T`          | `\| tail` |
+| `A`          | `\| awk`  |
+| `and`        | `\|`      |
 
 ### Extension
 | extension                  | execute                       |
