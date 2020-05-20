@@ -5,8 +5,7 @@
 * [tpope/vim-surround](#tpopevim-surround)
 * [tpope/vim-repeat](#tpopevim-repeat)
 * [tpope/vim-commentary](#tpopevim-commentary)
-* [Shougo/deoplete.nvim](#shougodeopletenvim)
-<!-- * [Shougo/neosnippet.vim](#shougoneosnippetvim) -->
+* [Shougo/deoplete.nvim](#shougodeopletenvim)<!--* [Shougo/neosnippet.vim](#shougoneosnippetvim) -->
 * [Shougo/neocomplete.vim](#shougoneocompletevim)
 * [SirVer/ultisnips](#sirverultisnips)
 * [honza/vim-snippets](#honzavim-snippets)
