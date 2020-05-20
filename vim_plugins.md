@@ -5,9 +5,9 @@
 * [tpope/vim-surround](#tpopevim-surround)
 * [tpope/vim-repeat](#tpopevim-repeat)
 * [tpope/vim-commentary](#tpopevim-commentary)
-* [Shougo/deoplete.nvim](#shougodeopletenvim)(neovim で使用中)
-<!-- * [Shougo/neosnippet.vim](#shougoneosnippetvim)(neovim で使用中) -->
-* [Shougo/neocomplete.vim](#shougoneocompletevim)(vim で使用中)
+* [Shougo/deoplete.nvim](#shougodeopletenvim)
+<!-- * [Shougo/neosnippet.vim](#shougoneosnippetvim) -->
+* [Shougo/neocomplete.vim](#shougoneocompletevim)
 * [SirVer/ultisnips](#sirverultisnips)
 * [honza/vim-snippets](#honzavim-snippets)
 * [junegunn/fzf](#junegunnfzf)
@@ -127,7 +127,7 @@ silent! call repeat#set("\<Plug>MyWonderfulMap", v:count)
 autocmd FileType apache setlocal commentstring=#\ %s
 ```
 
-## [Shougo/deoplete.nvim](https://github.com/Shougo/deoplete.nvim)(neovim で使用中)
+## [Shougo/deoplete.nvim](https://github.com/Shougo/deoplete.nvim)
 入力補完。
 
 > vim では以下が必要
@@ -157,7 +157,7 @@ deoplete.nvim を使用可能にする。
 let g:deoplete#enable_at_startup = 1
 ```
 
-<!-- ## [Shougo/neosnippet.vim](https://github.com/Shougo/neosnippet.vim)(neovim で使用中) -->
+<!-- ## [Shougo/neosnippet.vim](https://github.com/Shougo/neosnippet.vim) -->
 <!-- 現在開発はストップしていて、[Shougo/deoppet.nvim](https://github.com/Shougo/deoppet.nvim)に移行するらしいが、まだベーパーウェアな状態であるので未移行。 -->
 
 <!-- スニペット。deoplete と連携中。 -->
@@ -180,7 +180,7 @@ let g:deoplete#enable_at_startup = 1
 <!-- let g:neosnippet#snippets_directory='~/.vim/bundle/vim-snippets/snippets' -->
 <!-- ``` -->
 
-## [Shougo/neocomplete.vim](https://github.com/Shougo/neocomplete.vim)(vim で使用中)
+## [Shougo/neocomplete.vim](https://github.com/Shougo/neocomplete.vim)
 入力補完。
 * [Shougo/deoplete](https://github.com/Shougo/deoplete.nvim)に移行したい。neovim は移行済み。
 
