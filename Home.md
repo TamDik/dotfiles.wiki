@@ -1,4 +1,3 @@
-# dotfiles
 ## Install
 ```sh
 git clone https://github.com/TamDik/dotfiles.git
