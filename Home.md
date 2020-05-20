@@ -30,6 +30,7 @@ export DOTFILES=~/path/to/dotfiles
 
 ## VIM
 * [Plugins](https://github.com/TamDik/dotfiles/wiki/vim_plugins)
+
 `let mapleader = "\<Space>"` 
 ### Normal mode
 | map               | effect                      |
