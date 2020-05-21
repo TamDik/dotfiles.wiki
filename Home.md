@@ -15,6 +15,8 @@ export DOTFILES=~/path/to/dotfiles
 ## Requirements
 * zsh
     * `chsh -s $(which zsh)`
+* neovim
+    * [github](https://github.com/neovim/neovim) or [releases page](https://github.com/neovim/neovim/releases/)
 * 表示を適切にするためのフォント
     * [nerd-fonts](https://github.com/ryanoasis/nerd-fonts/blob/master/readme.md#font-installation)
 
