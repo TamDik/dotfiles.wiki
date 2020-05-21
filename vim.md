@@ -25,23 +25,24 @@
 ### Normal mode
 | map               | effect                      |
 | ----------------- | --------------------------- |
+| `<leader><Space>` | `:nohlsearch<CR>`           |
+| `<leader>s`       | `:split<CR>`                |
+| `<leader>v`       | `:vsplit<CR>`               |
+| `<leader>q`       | `:close<CR>`                |
+| `<leader>j`       | `:bprevious<CR>`            |
+| `<leader>k`       | `:bnext<CR>`                |
+| `nnoremap`        | `Y y$`                      |
+| `<leader>w`       | `:WrapToggle<CR>`           |
+| `<F5>`            | `:w<CR>:!compiler %<CR>`    |
 | `<leader>ff`      | `:Files<CR>`                |
 | `<leader>fb`      | `:Buffers<CR>`              |
 | `<leader>fl`      | `:Lines<CR>`                |
 | `<leader>ft`      | `:Tags<CR>`                 |
 | `<leader>fh`      | `:History<CR>`              |
 | `<leader>g`       | `:Goyo<CR>`                 |
-| `<leader><Space>` | `:nohl<CR>`                 |
-| `<leader>s`       | `:sp<CR>`                   |
-| `<leader>v`       | `:vs<CR>`                   |
-| `<leader>q`       | `:q<CR>`                    |
-| `<leader>j`       | `:bprevious<CR>`            |
-| `<leader>k`       | `:bnext<CR>`                |
 | `<leader>a`       | `:ALEToggle<CR>`            |
 | `<leader>[`       | `<Plug>(ale_previous_wrap)` |
 | `<leader>]`       | `<Plug>(ale_next_wrap)`     |
-| `<F5>`            | `:w<CR>:!compiler %<CR>`    |
-| `nnoremap`        | `Y y$`                      |
 
 ### Insert mode
 | map          | effect                                             |
