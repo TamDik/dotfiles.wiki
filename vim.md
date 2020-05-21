@@ -31,7 +31,7 @@
 | `<leader>q`       | `:close<CR>`                |
 | `<leader>j`       | `:bprevious<CR>`            |
 | `<leader>k`       | `:bnext<CR>`                |
-| `nnoremap`        | `Y y$`                      |
+| `Y`               | `y$`                        |
 | `<leader>w`       | `:WrapToggle<CR>`           |
 | `<F5>`            | `:w<CR>:!compiler %<CR>`    |
 | `<leader>ff`      | `:Files<CR>`                |
