@@ -608,4 +608,4 @@ let g:startify_change_to_vcs_root=1
 ```
 
 ### [cespare/vim-toml](https://github.com/cespare/vim-toml)
-`&filetype = toml` のシンタックスを追加
+`&filetype == 'toml'` のシンタックスを追加
