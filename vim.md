@@ -18,6 +18,8 @@
     * [christoomey/vim-tmux-navigator](#christoomeyvim-tmux-navigator)
     * [dense-analysis/ale](#dense-analysisale)
     * [junegunn/goyo.vim](#junegunngoyovim)
+    * [mhinz/vim-startify](#mhinzvim-startify)
+    * [cespare/vim-toml](#cesparevim-toml)
 
 
 `let mapleader = "\<Space>"` 
@@ -40,9 +42,9 @@
 | `<leader>ft`      | `:Tags<CR>`                 |
 | `<leader>fh`      | `:History<CR>`              |
 | `<leader>g`       | `:Goyo<CR>`                 |
-| `<leader>a`       | `:ALEToggle<CR>`            |
-| `<leader>[`       | `<Plug>(ale_previous_wrap)` |
-| `<leader>]`       | `<Plug>(ale_next_wrap)`     |
+| `<leader>aa`      | `:ALEToggle<CR>`            |
+| `<leader>ak`      | `<Plug>(ale_previous_wrap)` |
+| `<leader>aj`      | `<Plug>(ale_next_wrap)`     |
 
 ### Insert mode
 | map          | effect                                             |
@@ -577,3 +579,33 @@ let g:goyo_linenr = 0
 autocmd! User GoyoEnter nested call <SID>goyo_enter()
 autocmd! User GoyoLeave nested call <SID>goyo_leave()
 ```
+
+### [mhinz/vim-startify](https://github.com/mhinz/vim-startify)
+`vim` でファイルを指定せえずに起動した時の初期画面を装飾する。
+
+```
+" type=files の項目に出力されるファイル数
+let g:startify_files_number = 8
+
+" 一覧のタイトルの表示内容
+let g:startify_lists = [
+  \ { 'type': 'files',     'header': ['   Recent Files']},
+  \ { 'type': 'dir',       'header': ['   Current Directory -- ' . getcwd()] },
+  \ { 'type': 'sessions',  'header': ['   Sessions']},
+  \ { 'type': 'bookmarks', 'header': ['   Bookmarks']},
+  \ { 'type': 'commands',  'header': ['   Commands']},
+  \ ]
+
+" ブックマークの表示内容
+let g:startify_bookmarks = ["~/repos/github.com/TamDik"]
+
+" ヘッダーの出力内容
+let g:startify_custom_header=['一行目', '二行目']
+
+" バージョン管理されているファイルが選択された時に、そのプロジェクトのルートディレクトリに移動する。
+" 当然だが、`vim filename` のように startify を起動しない場合には、ルートに移動することはない。
+let g:startify_change_to_vcs_root=1
+```
+
+### [cespare/vim-toml](https://github.com/cespare/vim-toml)
+`&filetype = toml` のシンタックスを追加
