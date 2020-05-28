@@ -21,9 +21,9 @@
     * [mhinz/vim-startify](#mhinzvim-startify)
     * [cespare/vim-toml](#cesparevim-toml)
 
-
-`let mapleader = "\<Space>"` 
 ## Mapping
+`let mapleader = "\<Space>"` 
+
 ### Normal mode
 | map               | effect                      |
 | ----------------- | --------------------------- |
