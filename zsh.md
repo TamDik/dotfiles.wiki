@@ -52,9 +52,9 @@
 | CTRL-R | Paste the selected command from history onto the command-line  |
 | ALT-C  | cd into the selected directory                                 |
 
-| command | effect                                                      |
-| ------- | ----------------------------------------------------------- |
-| frc     | `rcdir` で設定されているファイル(dotfiles)を`$EDITOR`で開く |
-| fts     | tmux のセッションを選択する                                 |
-| fta     | tmux のセッションを選択し、アタッチする                     |
-| fbr     | 選択したブランチにチェックアウトする                        |
+| command | effect                                                                            |
+| ------- | --------------------------------------------------------------------------------- |
+| frc     | `rcdir` で設定されているディレクトリ(dotfiles)内のファイルを選択し`$EDITOR`で開く |
+| fts     | tmux のセッションを選択する                                                       |
+| fta     | tmux のセッションを選択し、アタッチする                                           |
+| fbr     | 選択したブランチにチェックアウトする                                              |
