@@ -1,8 +1,4 @@
 ## Install
-`$DOTFILES` で指定されたパスのディレクトリが作成され、そこにキャッシュやヒストリのファイルなどが保存される。
-(`$DOTFILES` がすでに存在している場合の動作は保証できないし、警告も出さない。)
-`$DOTFILES` のデフォルト値は `~/dotfiles` だが、変更したい場合には、`./setup.sh` を実行する前に `export` する。
-`./setup` が自動的に書き換えてくれるので、`zshenv` などに手動で追記する必要はない。
 ```sh
 git clone https://github.com/TamDik/dotfiles.git
 cd dotfiles
@@ -12,6 +8,10 @@ cd dotfiles
 
 ./setup.sh
 ```
+`$DOTFILES` で指定されたパスのディレクトリが作成され、そこにキャッシュやヒストリのファイルなどが保存される。
+(`$DOTFILES` がすでに存在している場合の動作は保証できないし、警告も出さない。)
+`$DOTFILES` のデフォルト値は `~/dotfiles` だが、変更したい場合には、`./setup.sh` を実行する前に `export` する。
+`./setup` が自動的に書き換えてくれるので、`zshenv` などに手動で追記する必要はない。
 
 ## Requirements
 * zsh
