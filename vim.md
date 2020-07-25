@@ -62,6 +62,12 @@
 | `%%`   | `getcmdtype() == ':' ? expand('%:h').'/' : '%%'` |
 
 
+### Terminal mode
+| map     | effect       |
+| ------- | ------------ |
+| `<Esc>` | `<C-\><C-n>` |
+
+
 
 ## Plugins
 ### [Shougo/dein.vim](https://github.com/Shougo/dein.vim)
