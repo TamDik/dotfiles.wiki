@@ -2,6 +2,7 @@
     * [Normal mode](#normal-mode)
     * [Insert mode](#insert-mode)
     * [Command-line mode](#command-line-mode)
+    * [Terminal mode](#terminal-mode)
 * [Plugins](#plugins)
     * [Shougo/dein.vim](#shougodeinvim)
     * [cocopon/iceberg.vim](#cocoponicebergvim)
