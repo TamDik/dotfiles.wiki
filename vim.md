@@ -1,5 +1,5 @@
 * [Mapping](#mapping)
-    * [Normal mode](#normal-node)
+    * [Normal mode](#normal-mode)
     * [Insert mode](#insert-mode)
     * [Command-line mode](#command-line-mode)
 * [Plugins](#plugins)
