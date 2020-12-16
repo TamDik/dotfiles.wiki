@@ -25,26 +25,24 @@
 `let mapleader = "\<Space>"` 
 
 ### Normal mode
-| map               | effect                      |
-| ----------------- | --------------------------- |
-| `<leader><Space>` | `:nohlsearch<CR>`           |
-| `<leader>s`       | `:split<CR>`                |
-| `<leader>v`       | `:vsplit<CR>`               |
-| `<leader>q`       | `:close<CR>`                |
-| `<leader>j`       | `:bprevious<CR>`            |
-| `<leader>k`       | `:bnext<CR>`                |
-| `Y`               | `y$`                        |
-| `<leader>w`       | `:WrapToggle<CR>`           |
-| `<F5>`            | `:w<CR>:!compiler %<CR>`    |
-| `<leader>ff`      | `:Files<CR>`                |
-| `<leader>fb`      | `:Buffers<CR>`              |
-| `<leader>fl`      | `:Lines<CR>`                |
-| `<leader>ft`      | `:Tags<CR>`                 |
-| `<leader>fh`      | `:History<CR>`              |
-| `<leader>g`       | `:Goyo<CR>`                 |
-| `<leader>aa`      | `:ALEToggle<CR>`            |
-| `<leader>ak`      | `<Plug>(ale_previous_wrap)` |
-| `<leader>aj`      | `<Plug>(ale_next_wrap)`     |
+| map               | effect                                                   |
+| ----------------- | -------------------------------------------------------- |
+| `<leader><Space>` | `:nohlsearch<CR>`                                        |
+| `<leader>s`       | `:split<CR>`                                             |
+| `<leader>v`       | `:vsplit<CR>`                                            |
+| `<leader>q`       | `:close<CR>`                                             |
+| `<leader>j`       | `:bprevious<CR>`                                         |
+| `<leader>k`       | `:bnext<CR>`                                             |
+| `Y`               | `y$`                                                     |
+| `<leader>w`       | `:WrapToggle<CR>`                                        |
+| `<F5>`            | `:w<CR>:!compiler %<CR>`                                 |
+| `<leader>ff`      | `:Files<CR>` ($FZF\_DEFAULT\_COMMAND = 'grep -rlI . \*') |
+| `<leader>fb`      | `:Buffers<CR>`                                           |
+| `<leader>fr`      | `:Rg<CR>`                                                |
+| `<leader>g`       | `:Goyo<CR>`                                              |
+| `<leader>aa`      | `:ALEToggle<CR>`                                         |
+| `<leader>ak`      | `<Plug>(ale_previous_wrap)`                              |
+| `<leader>aj`      | `<Plug>(ale_next_wrap)`                                  |
 
 ### Insert mode
 | map          | effect                                             |
