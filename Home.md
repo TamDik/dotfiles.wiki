@@ -21,7 +21,7 @@ setup.sh スクリプトが自動的に書き換えてくれるので、zshenv �
 * 表示を適切にするためのフォント
     * [nerd-fonts](https://github.com/ryanoasis/nerd-fonts/blob/master/readme.md#font-installation)
 
-## wiki
+## Details
 * [zsh](https://github.com/TamDik/dotfiles/wiki/zsh)
 * [vim](https://github.com/TamDik/dotfiles/wiki/vim)
 * [tmux](https://github.com/TamDik/dotfiles/wiki/tmux)
