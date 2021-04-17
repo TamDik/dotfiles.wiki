@@ -1,3 +1,4 @@
+* [Note](#note)
 * [Mapping](#mapping)
     * [Normal mode](#normal-mode)
     * [Insert mode](#insert-mode)
@@ -21,6 +22,10 @@
     * [junegunn/goyo.vim](#junegunngoyovim)
     * [mhinz/vim-startify](#mhinzvim-startify)
     * [cespare/vim-toml](#cesparevim-toml)
+
+## Note
+`:checkhelth provider`でPython 3 providerがERRORになった場合は，`pip install pynvim`を実行する．
+
 
 ## Mapping
 `let mapleader = "\<Space>"` 
