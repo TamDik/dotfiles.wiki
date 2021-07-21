@@ -1,4 +1,5 @@
 * [Note](#note)
+* [Install](#install)
 * [Mapping](#mapping)
     * [Normal mode](#normal-mode)
     * [Insert mode](#insert-mode)
@@ -25,6 +26,25 @@
 
 ## Note
 `:checkhelth provider`でPython 3 providerがERRORになった場合は，`pip install pynvim`を実行する．
+
+
+## Install
+
+### [Neovim](https://github.com/neovim/neovim/wiki/Building-Neovim)
+
+Build prerequisites
+```sh
+# MacOS
+brew install ninja libtool automake cmake pkg-config gettext curl
+
+# Ubuntu
+sudo apt-get install ninja-build gettext libtool libtool-bin autoconf automake cmake g++ pkg-config unzip curl
+```
+
+Install
+```sh
+make CMAKE_INSTALL_PREFIX=$HOME/local/nvim install
+```
 
 
 ## Mapping
